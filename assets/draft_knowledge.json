@@ -1,0 +1,41 @@
+{
+  "synergies": {
+    "Frank": { "Lou": 0.9, "Poco": 0.8, "Pam": 0.7 },
+    "Spike": { "Tara": 0.9, "Shelly": 0.8, "Colt": 0.75, "Gene": 0.7 },
+    "Bo": { "Piper": 0.8, "Belle": 0.75, "Shelly": 0.7 },
+    "Poco": { "Pam": 0.85, "Frank": 0.8, "Byron": 0.7 },
+    "Gene": { "Sandy": 0.8, "Spike": 0.75, "Tara": 0.7 },
+    "Rosa": { "Poco": 0.8, "Pam": 0.75, "Colt": 0.7 },
+    "Tara": { "Gene": 0.85, "Spike": 0.8, "Sandy": 0.75 },
+    "Lou": { "Frank": 0.9, "Spike": 0.7 },
+    "Sandy": { "Gene": 0.8, "Tara": 0.75, "Poco": 0.7 },
+    "Colt": { "Rosa": 0.8, "Frank": 0.7 }
+  },
+  "counters": {
+    "Mortis": { "Piper": 0.9, "Belle": 0.8, "Barley": 0.85, "Dynamike": 0.8 },
+    "Edgar": { "Bull": 0.9, "Shelly": 0.85, "Rosa": 0.8, "Piper": 0.7 },
+    "Surge": { "Frank": 0.8, "Bull": 0.75, "El Primo": 0.7 },
+    "Colette": { "Frank": 0.9, "Bull": 0.85, "El Primo": 0.8 },
+    "Piper": { "Mortis": 0.85, "Edgar": 0.8, "Bo": 0.7 },
+    "Bull": { "Edgar": 0.85, "Piper": 0.8, "Colt": 0.75 },
+    "Frank": { "Colette": 0.9, "Colt": 0.8, "Surge": 0.75 },
+    "Barley": { "Mortis": 0.85, "Edgar": 0.8 },
+    "Tara": { "Mortis": 0.8, "Edgar": 0.7 }
+  },
+  "roles": {
+    "Frank": "Tanque", "Bull": "Tanque", "El Primo": "Tanque", "Rosa": "Tanque", "Buster": "Tanque", "Hank": "Tanque",
+    "Piper": "Francotirador", "Belle": "Francotirador", "Bo": "Francotirador", "Brock": "Francotirador", "Mandy": "Francotirador", "Angelo": "Francotirador",
+    "Spike": "Daño", "Colt": "Daño", "Rico": "Daño", "Emz": "Daño", "Squeak": "Daño",
+    "Leon": "Asesino", "Mortis": "Asesino", "Edgar": "Asesino", "Stu": "Asesino", "Buzz": "Asesino", "Cordelius": "Asesino",
+    "Poco": "Soporte", "Pam": "Soporte", "Byron": "Soporte", "Gus": "Soporte", "Kit": "Soporte",
+    "Gene": "Controlador", "Sandy": "Controlador", "Tara": "Controlador", "Lou": "Controlador", "Charlie": "Controlador",
+    "Barley": "Lanzador", "Dynamike": "Lanzador", "Tick": "Lanzador", "Sprout": "Lanzador", "Grom": "Lanzador", "Larry & Lawrie": "Lanzador"
+  },
+  "archetypes": {
+    "Brawl Ball": ["Agresión", "Sostén", "Control"],
+    "Gem Grab": ["Control", "Sostén", "Daño"],
+    "Hot Zone": ["Sostén", "Control", "Daño"],
+    "Knockout": ["Control", "Francotirador", "Sostén"],
+    "Heist": ["Agresión", "Daño", "Lanzador"]
+  }
+}
