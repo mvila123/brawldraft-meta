@@ -1,0 +1,43 @@
+{
+  "version": "2.0",
+  "updated": "2026-12-09",
+  "brawlers": {
+    "Brawl Ball": {
+      "Spike": { "wr_global": 58.5 },
+      "Frank": { "wr_global": 56.2 },
+      "Shelly": { "wr_global": 55.0 },
+      "Bull": { "wr_global": 53.8 },
+      "Leon": { "wr_global": 52.1 }
+    },
+    "Gem Grab": {
+      "Poco": { "wr_global": 57.3 },
+      "Gene": { "wr_global": 56.0 },
+      "Spike": { "wr_global": 55.4 },
+      "Sandy": { "wr_global": 54.2 },
+      "Pam": { "wr_global": 53.9 }
+    },
+    "Heist": {
+      "Colette": { "wr_global": 60.1 },
+      "Chuck": { "wr_global": 58.0 },
+      "Bull": { "wr_global": 56.5 },
+      "Rico": { "wr_global": 54.0 }
+    },
+    "Bounty": {
+      "Piper": { "wr_global": 57.8 },
+      "Belle": { "wr_global": 55.5 },
+      "Brock": { "wr_global": 54.1 }
+    },
+    "Hot Zone": {
+      "Lou": { "wr_global": 59.0 },
+      "Amber": { "wr_global": 56.4 },
+      "Poco": { "wr_global": 55.8 }
+    },
+    "Knockout": {
+      "Piper": { "wr_global": 58.0 },
+      "Gene": { "wr_global": 56.2 },
+      "Angelo": { "wr_global": 55.5 }
+    }
+  },
+  "synergies": {},
+  "counters": {}
+}
