@@ -1,43 +1,207 @@
 {
-  "version": "2.0",
-  "updated": "2026-12-09",
-  "brawlers": {
-    "Brawl Ball": {
-      "Spike": { "wr_global": 58.5 },
-      "Frank": { "wr_global": 56.2 },
-      "Shelly": { "wr_global": 55.0 },
-      "Bull": { "wr_global": 53.8 },
-      "Leon": { "wr_global": 52.1 }
-    },
-    "Gem Grab": {
-      "Poco": { "wr_global": 57.3 },
-      "Gene": { "wr_global": 56.0 },
-      "Spike": { "wr_global": 55.4 },
-      "Sandy": { "wr_global": 54.2 },
-      "Pam": { "wr_global": 53.9 }
-    },
-    "Heist": {
-      "Colette": { "wr_global": 60.1 },
-      "Chuck": { "wr_global": 58.0 },
-      "Bull": { "wr_global": 56.5 },
-      "Rico": { "wr_global": 54.0 }
-    },
-    "Bounty": {
-      "Piper": { "wr_global": 57.8 },
-      "Belle": { "wr_global": 55.5 },
-      "Brock": { "wr_global": 54.1 }
-    },
-    "Hot Zone": {
-      "Lou": { "wr_global": 59.0 },
-      "Amber": { "wr_global": 56.4 },
-      "Poco": { "wr_global": 55.8 }
-    },
-    "Knockout": {
-      "Piper": { "wr_global": 58.0 },
-      "Gene": { "wr_global": 56.2 },
-      "Angelo": { "wr_global": 55.5 }
-    }
+ "Brawl Ball": {
+  "Spike": {
+   "wr_global": 58.5
   },
-  "synergies": {},
-  "counters": {}
+  "Frank": {
+   "wr_global": 56.2
+  },
+  "Shelly": {
+   "wr_global": 54.0
+  },
+  "Bull": {
+   "wr_global": 53.5
+  }
+ },
+ "Gem Grab": {
+  "Poco": {
+   "wr_global": 57.3
+  },
+  "Gene": {
+   "wr_global": 56.0
+  },
+  "Spike": {
+   "wr_global": 55.4
+  },
+  "Sandy": {
+   "wr_global": 54.0
+  }
+ },
+ "Heist": {
+  "Colette": {
+   "wr_global": 60.1
+  },
+  "Chuck": {
+   "wr_global": 58.0
+  },
+  "Bull": {
+   "wr_global": 56.0
+  }
+ },
+ "Bounty": {
+  "Piper": {
+   "wr_global": 57.8
+  },
+  "Belle": {
+   "wr_global": 55.5
+  },
+  "Brock": {
+   "wr_global": 54.0
+  }
+ },
+ "Hot Zone": {
+  "Lou": {
+   "wr_global": 59.0
+  },
+  "Amber": {
+   "wr_global": 56.4
+  },
+  "Poco": {
+   "wr_global": 55.0
+  }
+ },
+ "Knockout": {
+  "Piper": {
+   "wr_global": 58.0
+  },
+  "Gene": {
+   "wr_global": 56.2
+  },
+  "Angelo": {
+   "wr_global": 55.0
+  }
+ },
+ "roles": {
+  "Frank": "Tanque",
+  "Bull": "Tanque",
+  "El Primo": "Tanque",
+  "Rosa": "Tanque",
+  "Buster": "Tanque",
+  "Hank": "Tanque",
+  "Darryl": "Tanque",
+  "Piper": "Francotirador",
+  "Belle": "Francotirador",
+  "Bo": "Francotirador",
+  "Brock": "Francotirador",
+  "Mandy": "Francotirador",
+  "Angelo": "Francotirador",
+  "Spike": "Daño",
+  "Colt": "Daño",
+  "Rico": "Daño",
+  "Emz": "Daño",
+  "Squeak": "Daño",
+  "Leon": "Asesino",
+  "Mortis": "Asesino",
+  "Edgar": "Asesino",
+  "Stu": "Asesino",
+  "Buzz": "Asesino",
+  "Cordelius": "Asesino",
+  "Poco": "Soporte",
+  "Pam": "Soporte",
+  "Byron": "Soporte",
+  "Gus": "Soporte",
+  "Gene": "Controlador",
+  "Sandy": "Controlador",
+  "Tara": "Controlador",
+  "Lou": "Controlador",
+  "Charlie": "Controlador",
+  "Barley": "Lanzador",
+  "Dynamike": "Lanzador",
+  "Tick": "Lanzador",
+  "Sprout": "Lanzador",
+  "Grom": "Lanzador",
+  "Larry & Lawrie": "Lanzador"
+ },
+ "synergies": {
+  "Frank": {
+   "Poco": 0.95,
+   "Pam": 0.85,
+   "Lou": 0.9
+  },
+  "Poco": {
+   "Frank": 0.95,
+   "Pam": 0.85,
+   "Rosa": 0.8,
+   "Byron": 0.75
+  },
+  "Pam": {
+   "Poco": 0.85,
+   "Frank": 0.85,
+   "Rosa": 0.8
+  },
+  "Rosa": {
+   "Poco": 0.8,
+   "Pam": 0.8,
+   "Frank": 0.75
+  },
+  "Tara": {
+   "Gene": 0.9,
+   "Sandy": 0.85,
+   "Spike": 0.8
+  },
+  "Gene": {
+   "Tara": 0.9,
+   "Sandy": 0.85
+  },
+  "Spike": {
+   "Tara": 0.8,
+   "Sandy": 0.75
+  },
+  "Lou": {
+   "Frank": 0.9,
+   "Spike": 0.75
+  },
+  "Sandy": {
+   "Tara": 0.85,
+   "Gene": 0.85,
+   "Spike": 0.75
+  }
+ },
+ "counters": {
+  "Mortis": {
+   "Piper": 0.9,
+   "Belle": 0.85,
+   "Barley": 0.9,
+   "Dynamike": 0.85
+  },
+  "Edgar": {
+   "Piper": 0.9,
+   "Belle": 0.85,
+   "Brock": 0.8
+  },
+  "Colette": {
+   "Frank": 0.95,
+   "Bull": 0.9,
+   "El Primo": 0.85
+  },
+  "Bull": {
+   "Edgar": 0.85,
+   "Mortis": 0.8,
+   "Piper": 0.75
+  },
+  "Surge": {
+   "Frank": 0.8,
+   "Bull": 0.75,
+   "Rosa": 0.7
+  },
+  "Piper": {
+   "Mortis": 0.85,
+   "Edgar": 0.85,
+   "Bull": 0.8
+  },
+  "Barley": {
+   "Frank": 0.85,
+   "Bull": 0.85,
+   "Rosa": 0.8
+  },
+  "Dynamike": {
+   "Frank": 0.8,
+   "Bull": 0.8
+  }
+ },
+ "_info": {
+  "version": "2026.12.14.0448",
+  "updated": "2026-12-14T04:48:02.012195+00:00",
+  "source": "Fallback"
+ }
 }
