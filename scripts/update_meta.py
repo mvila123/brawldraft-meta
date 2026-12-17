@@ -3,96 +3,118 @@ import json, os, sys, datetime, urllib.request
 API = "https://api.brawlapi.com/v1"
 
 def get(path):
-    req = urllib.request.Request(API + path, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"})
-    with urllib.request.urlopen(req, timeout=20) as r:
+    req = urllib.request.Request(API + path, headers={"User-Agent": "BrawlDraft/3.1"})
+    with urllib.request.urlopen(req, timeout=25) as r:
         return json.load(r)
 
-def lst(x): return x if isinstance(x, list) else (x or {}).get("list", [])
+def lst(x):
+    return x if isinstance(x, list) else (x or {}).get("list", [])
+
 def load(p, d):
     try:
-        with open(p, encoding="utf-8") as f: return json.load(f)
-    except Exception: return d
-def fix(n): return str(n).title() if str(n).isupper() else str(n)
-def r1(x): return round(x, 1)
+        with open(p, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return d
 
-# DATOS DE RESPALDO: Si la API falla, usamos esto para que tu app tenga datos.
-FALLBACK_DATA = {
-    "Brawl Ball": {"Spike": {"wr_global": 58.5}, "Frank": {"wr_global": 56.2}, "Shelly": {"wr_global": 54.0}, "Bull": {"wr_global": 53.5}},
-    "Gem Grab": {"Poco": {"wr_global": 57.3}, "Gene": {"wr_global": 56.0}, "Spike": {"wr_global": 55.4}, "Sandy": {"wr_global": 54.0}},
-    "Heist": {"Colette": {"wr_global": 60.1}, "Chuck": {"wr_global": 58.0}, "Bull": {"wr_global": 56.0}},
-    "Bounty": {"Piper": {"wr_global": 57.8}, "Belle": {"wr_global": 55.5}, "Brock": {"wr_global": 54.0}},
-    "Hot Zone": {"Lou": {"wr_global": 59.0}, "Amber": {"wr_global": 56.4}, "Poco": {"wr_global": 55.0}},
-    "Knockout": {"Piper": {"wr_global": 58.0}, "Gene": {"wr_global": 56.2}, "Angelo": {"wr_global": 55.0}}
-}
+def fix(n):
+    n = str(n).strip()
+    return n if not n.isupper() else n.title()
 
 def main():
-    print("Iniciando actualización del Meta...")
-    
-    # 1. Cargar nuestras sinergias y counters manuales
     know = load("assets/draft_knowledge.json", {})
-    roles = know.get("roles", {})
-    
-    mode_acc = {}
-    api_success = False
-    
-    # 2. Intentar obtener datos reales de la API (BrawlAPI)
+    roles = dict(know.get("roles", {}))
+    synergies = know.get("synergies", {})
+    counters = know.get("counters", {})
+
+    # 1) roster completo
     try:
-        print("Consultando BrawlAPI...")
-        maps = lst(get("/maps"))
-        
-        # BrawlAPI no da stats en /maps, así que consultamos el detalle de 15 mapas al azar para no saturar
-        mapas_a_consultar = maps[:15] 
-        
-        for m in mapas_a_consultar:
-            map_id = m.get("id")
-            try:
-                detalle = get(f"/maps/{map_id}")
-                gm = detalle.get("gameMode")
-                mode = gm.get("name") if isinstance(gm, dict) else gm
-                if not mode: continue
-                
-                for s in detalle.get("stats") or []:
-                    n, wr = s.get("brawler"), s.get("winRate")
-                    if n is None or wr is None: continue
-                    
-                    b_name = fix(n)
-                    wr, use = float(wr), float(s.get("useRate") or 0) or 1.0
-                    acc = mode_acc.setdefault(mode, {}).setdefault(b_name, [0.0, 0.0])
-                    acc[0] += wr * use
-                    acc[1] += use
-            except Exception:
-                continue # Si un mapa falla, pasamos al siguiente sin romper todo
-                
-        if mode_acc:
-            api_success = True
-            print("✅ Datos reales obtenidos de la API.")
+        brawlers_raw = lst(get("/brawlers"))
     except Exception as e:
-        print(f"⚠️ La API falló o bloqueó la conexión: {e}")
+        print("API /brawlers falló:", e)
+        sys.exit(1)
 
-    # 3. Decidir qué datos usar (API Real o Respaldo)
-    if not api_success:
-        print("⚠️ Usando datos de respaldo (Fallback) para que la app funcione.")
-        meta = FALLBACK_DATA
-    else:
-        meta = {mode: {n: {"wr_global": r1(a[0] / a[1])} for n, a in bs.items()} for mode, bs in mode_acc.items()}
+    names_by_id = {}
+    brawler_meta = {}
+    for b in brawlers_raw:
+        bid = b.get("id")
+        name = fix(b.get("name"))
+        names_by_id[bid] = name
+        c = b.get("class")
+        cname = c.get("name") if isinstance(c, dict) else c
+        if cname and name not in roles:
+            roles[name] = str(cname)
+        brawler_meta[name] = {"wr_global": None, "wr_modes": {}, "wr_maps": {}}
 
-    # 4. Fusionar con el conocimiento estratégico (sinergias, counters, roles)
-    meta.update({
-        "roles": roles, 
-        "synergies": know.get("synergies", {}),
-        "counters": know.get("counters", {}),
-        "_info": {
-            "version": datetime.datetime.now().strftime("%Y.%m.%d.%H%M"), 
-            "updated": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-            "source": "API Real" if api_success else "Fallback"
-        }
-    })
+    # 2) stats por modo y por mapa (detalle por mapa)
+    mode_acc = {}
+    map_acc = {}
+    map_mode = {}
 
-    # 5. Guardar el archivo
+    try:
+        maps = lst(get("/maps"))
+        for m in maps[:60]:
+            mid = m.get("id")
+            mname = m.get("name")
+            try:
+                det = get(f"/maps/{mid}")
+            except Exception:
+                continue
+            gm = det.get("gameMode")
+            mode = gm.get("name") if isinstance(gm, dict) else gm
+            if not mode or not mname:
+                continue
+            map_mode[mname] = mode
+            for s in det.get("stats") or []:
+                raw_b = s.get("brawler")
+                n = names_by_id.get(raw_b) or fix(raw_b)
+                wr = s.get("winRate")
+                if n is None or wr is None or n not in brawler_meta:
+                    continue
+                wr = float(wr)
+                use = float(s.get("useRate") or 0) or 1.0
+
+                mode_acc.setdefault(mode, {}).setdefault(n, [0.0, 0.0])
+                mode_acc[mode][n][0] += wr * use
+                mode_acc[mode][n][1] += use
+
+                map_acc.setdefault(mname, {}).setdefault(n, [0.0, 0.0])
+                map_acc[mname][n][0] += wr * use
+                map_acc[mname][n][1] += use
+    except Exception as e:
+        print("API /maps falló:", e)
+
+    # 3) volcar SIN mezclar modos
+    for mode, bs in mode_acc.items():
+        for n, acc in bs.items():
+            if acc[1] > 0 and n in brawler_meta:
+                brawler_meta[n]["wr_modes"][mode] = round(acc[0] / acc[1], 1)
+
+    for mname, bs in map_acc.items():
+        for n, acc in bs.items():
+            if acc[1] > 0 and n in brawler_meta:
+                brawler_meta[n]["wr_maps"][mname] = round(acc[0] / acc[1], 1)
+
+    # wr_global = promedio ponderado de SUS propios modos, nunca de otros
+    for n, data in brawler_meta.items():
+        vals = list(data["wr_modes"].values()) or list(data["wr_maps"].values())
+        data["wr_global"] = round(sum(vals) / len(vals), 1) if vals else 50.0
+
+    meta = {
+        "version": datetime.datetime.utcnow().strftime("%Y.%m.%d.%H%M"),
+        "updated": datetime.datetime.utcnow().isoformat() + "Z",
+        "source": "BrawlAPI + draft_knowledge",
+        "brawlers": brawler_meta,
+        "maps": {m: {"mode": md} for m, md in map_mode.items()},
+        "roles": roles,
+        "synergies": synergies,
+        "counters": counters,
+    }
+
     os.makedirs("docs", exist_ok=True)
-    with open("docs/meta.json", "w", encoding="utf-8") as f: 
+    with open("docs/meta.json", "w", encoding="utf-8") as f:
         json.dump(meta, f, ensure_ascii=False, indent=1)
-        
-    print("¡Éxito! meta.json generado correctamente.")
+    print(f"OK: {len(brawler_meta)} brawlers, {len(mode_acc)} modos, {len(map_acc)} mapas")
 
-if __name__ == "__main__": main()
+if __name__ == "__main__":
+    main()
