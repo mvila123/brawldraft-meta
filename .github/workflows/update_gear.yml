@@ -1,0 +1,52 @@
+name: Update gear notes with Gemini
+
+on:
+  push:
+    paths:
+      - assets/patch_notes.md
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Update gear_notes with Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-2.0-flash
+        run: python scripts/update_gear_with_gemini.py
+
+      - name: Regenerate meta.json
+        run: python scripts/update_meta.py
+
+      - name: Commit changes
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- assets/gear_notes.json docs/meta.json; then
+            echo "::notice::No changes produced. Nothing to commit."
+            exit 0
+          fi
+          git add assets/gear_notes.json docs/meta.json
+          git commit -m "chore(gemini): update gear notes [skip ci]"
+          git push origin main
+
+      - name: Clear patch_notes.md (evita loop)
+        run: |
+          printf '# Pega acá las notas del próximo parche\n\n(reemplazá este contenido con las notas oficiales de Supercell)\n' > assets/patch_notes.md
+          git add assets/patch_notes.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: clear patch_notes after gemini run [skip ci]"
+            git push origin main
+          fi
