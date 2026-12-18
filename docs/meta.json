@@ -1,74 +1,704 @@
 {
- "Brawl Ball": {
-  "Spike": {
-   "wr_global": 58.5
+ "version": "2026.12.18.1344",
+ "updated": "2026-12-18T13:44:06.222029Z",
+ "source": "BrawlAPI + draft_knowledge",
+ "brawlers": {
+  "Vince": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
   },
-  "Frank": {
-   "wr_global": 56.2
+  "Cosmo": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
   },
-  "Shelly": {
-   "wr_global": 54.0
+  "Wendy": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
   },
-  "Bull": {
-   "wr_global": 53.5
-  }
- },
- "Gem Grab": {
-  "Poco": {
-   "wr_global": 57.3
+  "Nori": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
   },
-  "Gene": {
-   "wr_global": 56.0
+  "Bolt": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
   },
-  "Spike": {
-   "wr_global": 55.4
+  "Starr Nova": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
   },
-  "Sandy": {
-   "wr_global": 54.0
-  }
- },
- "Heist": {
-  "Colette": {
-   "wr_global": 60.1
+  "Damian": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
   },
-  "Chuck": {
-   "wr_global": 58.0
+  "Najia": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
   },
-  "Bull": {
-   "wr_global": 56.0
-  }
- },
- "Bounty": {
-  "Piper": {
-   "wr_global": 57.8
+  "Sirius": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
   },
-  "Belle": {
-   "wr_global": 55.5
+  "Glowy": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
   },
-  "Brock": {
-   "wr_global": 54.0
-  }
- },
- "Hot Zone": {
-  "Lou": {
-   "wr_global": 59.0
+  "Gigi": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
   },
-  "Amber": {
-   "wr_global": 56.4
+  "Pierce": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
   },
-  "Poco": {
-   "wr_global": 55.0
-  }
- },
- "Knockout": {
-  "Piper": {
-   "wr_global": 58.0
+  "Ziggy": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
   },
-  "Gene": {
-   "wr_global": 56.2
+  "Mina": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Trunk": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Alli": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Kaze": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Jae-Yong": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Finx": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Lumi": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Ollie": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Meeple": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Buzz Lightyear": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Juju": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Shade": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Kenji": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Moe": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Clancy": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Berry": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Lily": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Draco": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
   },
   "Angelo": {
-   "wr_global": 55.0
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Melodie": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Larry & Lawrie": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Kit": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Mico": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Charlie": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Chuck": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Pearl": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Doug": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Cordelius": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Hank": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Maisie": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Willow": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "R-T": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Mandy": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Gray": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Chester": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Buster": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Gus": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Sam": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Otis": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Bonnie": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Janet": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Eve": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Fang": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Lola": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Meg": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Ash": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Griff": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Buzz": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Grom": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Squeak": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Belle": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Stu": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Ruffs": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Edgar": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Byron": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Lou": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Amber": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Colette": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Surge": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Sprout": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Nani": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Gale": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Jacky": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Max": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Mr. P": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Emz": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Bea": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Sandy": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "8-Bit": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Bibi": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Carl": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Rosa": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Leon": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Tick": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Gene": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Frank": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Penny": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Darryl": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Tara": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Pam": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Piper": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Bo": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Poco": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Crow": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Mortis": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "El Primo": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Dynamike": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Nita": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Jessie": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Barley": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Spike": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Rico": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Brock": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Bull": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Colt": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  },
+  "Shelly": {
+   "wr_global": 50.0,
+   "wr_modes": {},
+   "wr_maps": {}
+  }
+ },
+ "maps": {
+  "Temple Ruins": {
+   "mode": "Bounty"
+  },
+  "Stone Fort": {
+   "mode": "Bounty"
+  },
+  "Deathcap Trap": {
+   "mode": "Gem Grab"
+  },
+  "Crystal Clearing": {
+   "mode": "Bounty"
+  },
+  "Snake Prairie": {
+   "mode": "Bounty"
+  },
+  "Shooting Star": {
+   "mode": "Bounty"
+  },
+  "Outlaw Camp": {
+   "mode": "Bounty"
+  },
+  "Hard Rock Mine": {
+   "mode": "Gem Grab"
+  },
+  "Crystal Arcade": {
+   "mode": "Gem Grab"
+  },
+  "Gem Fort": {
+   "mode": "Gem Grab"
+  },
+  "Undermine": {
+   "mode": "Gem Grab"
+  },
+  "Deep Diner": {
+   "mode": "Gem Grab"
+  },
+  "Skull Creek": {
+   "mode": "Duo Showdown"
+  },
+  "Scorched Stone": {
+   "mode": "Duo Showdown"
+  },
+  "Rockwall Brawl": {
+   "mode": "Duo Showdown"
+  },
+  "Feast Or Famine": {
+   "mode": "Duo Showdown"
+  },
+  "Bandit Stash": {
+   "mode": "Heist"
+  },
+  "Kaboom Canyon": {
+   "mode": "Heist"
+  },
+  "Safe Zone": {
+   "mode": "Heist"
+  },
+  "Team Day": {
+   "mode": "Big Game"
+  },
+  "Hideout": {
+   "mode": "Bounty"
+  },
+  "G.g. Mortuary": {
+   "mode": "Heist"
+  },
+  "Backyard Bowl": {
+   "mode": "Brawl Ball"
+  },
+  "Triple Dribble": {
+   "mode": "Brawl Ball"
+  },
+  "Pinhole Punt": {
+   "mode": "Brawl Ball"
+  },
+  "Pachinko Park": {
+   "mode": "Robo Rumble"
+  },
+  "Double Trouble": {
+   "mode": "Solo Showdown"
+  },
+  "Steel Junction": {
+   "mode": "Robo Rumble"
+  },
+  "Chew Out": {
+   "mode": "Big Game"
+  },
+  "Sapphire Plains": {
+   "mode": "Gem Grab"
+  },
+  "Acid Lakes": {
+   "mode": "Duo Showdown"
+  },
+  "Cavern Churn": {
+   "mode": "Duo Showdown"
+  },
+  "Keep Safe": {
+   "mode": "Robo Rumble"
+  },
+  "Chill Space": {
+   "mode": "Gem Grab"
+  },
+  "Echo Chamber": {
+   "mode": "Gem Grab"
+  },
+  "Fancy Fencing": {
+   "mode": "Heist"
+  },
+  "Island Invasion": {
+   "mode": "Duo Showdown"
+  },
+  "Forks Out": {
+   "mode": "Heist"
+  },
+  "Flooded Mine": {
+   "mode": "Gem Grab"
+  },
+  "Cactus Corridor": {
+   "mode": "Heist"
+  },
+  "Sneaky Fields": {
+   "mode": "Brawl Ball"
+  },
+  "Super Beach": {
+   "mode": "Brawl Ball"
+  },
+  "Puddle Splash": {
+   "mode": "Brawl Ball"
+  },
+  "Hot Potato": {
+   "mode": "Heist"
+  },
+  "Canal Grande": {
+   "mode": "Bounty"
+  },
+  "Hot Maze": {
+   "mode": "Duo Showdown"
+  },
+  "Machine Zone": {
+   "mode": "Boss Fight"
+  },
+  "Snow Fort": {
+   "mode": "Gem Grab"
+  },
+  "Holiday Chill": {
+   "mode": "Gem Grab"
+  },
+  "Snowball Fight": {
+   "mode": "Gem Grab"
   }
  },
  "roles": {
@@ -110,7 +740,77 @@
   "Tick": "Lanzador",
   "Sprout": "Lanzador",
   "Grom": "Lanzador",
-  "Larry & Lawrie": "Lanzador"
+  "Larry & Lawrie": "Lanzador",
+  "Vince": "Damage Dealer",
+  "Cosmo": "Controller",
+  "Wendy": "Support",
+  "Nori": "Assassin",
+  "Bolt": "Tank",
+  "Starr Nova": "Assassin",
+  "Damian": "Tank",
+  "Najia": "Damage Dealer",
+  "Sirius": "Controller",
+  "Glowy": "Support",
+  "Gigi": "Assassin",
+  "Pierce": "Marksman",
+  "Ziggy": "Controller",
+  "Mina": "Damage Dealer",
+  "Trunk": "Tank",
+  "Alli": "Assassin",
+  "Kaze": "Assassin",
+  "Jae-Yong": "Support",
+  "Finx": "Controller",
+  "Lumi": "Damage Dealer",
+  "Ollie": "Tank",
+  "Meeple": "Controller",
+  "Buzz Lightyear": "Damage Dealer",
+  "Juju": "Artillery",
+  "Shade": "Assassin",
+  "Kenji": "Assassin",
+  "Moe": "Damage Dealer",
+  "Clancy": "Damage Dealer",
+  "Berry": "Support",
+  "Lily": "Assassin",
+  "Draco": "Tank",
+  "Melodie": "Assassin",
+  "Kit": "Support",
+  "Mico": "Assassin",
+  "Chuck": "Controller",
+  "Pearl": "Damage Dealer",
+  "Doug": "Support",
+  "Maisie": "Marksman",
+  "Willow": "Controller",
+  "R-T": "Damage Dealer",
+  "Gray": "Support",
+  "Chester": "Damage Dealer",
+  "Sam": "Assassin",
+  "Otis": "Controller",
+  "Bonnie": "Marksman",
+  "Janet": "Marksman",
+  "Eve": "Damage Dealer",
+  "Fang": "Assassin",
+  "Lola": "Damage Dealer",
+  "Meg": "Tank",
+  "Ash": "Tank",
+  "Griff": "Controller",
+  "Ruffs": "Support",
+  "Amber": "Controller",
+  "Colette": "Damage Dealer",
+  "Surge": "Damage Dealer",
+  "Nani": "Marksman",
+  "Gale": "Controller",
+  "Jacky": "Tank",
+  "Max": "Support",
+  "Mr. P": "Controller",
+  "Bea": "Marksman",
+  "8-Bit": "Damage Dealer",
+  "Bibi": "Tank",
+  "Carl": "Damage Dealer",
+  "Penny": "Controller",
+  "Crow": "Assassin",
+  "Nita": "Damage Dealer",
+  "Jessie": "Controller",
+  "Shelly": "Damage Dealer"
  },
  "synergies": {
   "Frank": {
@@ -198,10 +898,5 @@
    "Frank": 0.8,
    "Bull": 0.8
   }
- },
- "_info": {
-  "version": "2026.12.17.1405",
-  "updated": "2026-12-17T14:05:57.845507+00:00",
-  "source": "Fallback"
  }
 }
