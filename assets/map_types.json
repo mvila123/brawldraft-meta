@@ -1,0 +1,19 @@
+{
+  "mode_defaults": {
+    "BRAWL_BALL": { "walls": "high",   "bushes": "low",    "openness": "low",    "objective": "ball" },
+    "GEM_GRAB":   { "walls": "medium", "bushes": "medium", "openness": "medium", "objective": "gems" },
+    "HEIST":      { "walls": "medium", "bushes": "low",    "openness": "medium", "objective": "safe" },
+    "BOUNTY":     { "walls": "low",    "bushes": "low",    "openness": "high",   "objective": "stars" },
+    "HOT_ZONE":   { "walls": "medium", "bushes": "medium", "openness": "medium", "objective": "zone" },
+    "KNOCKOUT":   { "walls": "low",    "bushes": "low",    "openness": "high",   "objective": "none" }
+  },
+  "overrides": {
+    "Hard Rock Mine":    { "bushes": "high", "walls": "low" },
+    "Snake Prairie":     { "bushes": "high", "walls": "low" },
+    "Open Business":     { "openness": "high", "walls": "low" },
+    "Kaboom Canyon":     { "walls": "high", "objective": "safe" },
+    "Triple Dribble":    { "walls": "high", "objective": "ball" },
+    "Fuerte de gemas":   { "bushes": "high", "walls": "medium" },
+    "Cueva subterránea": { "walls": "high", "bushes": "high" }
+  }
+}
