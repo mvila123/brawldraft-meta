@@ -1,1 +1,14 @@
-{}
+{
+  "Griff": {
+    "by_map_type": {
+      "closed": { "gadget": "Wall Breaker" },
+      "open":   { "gadget": "Keep the Change" }
+    }
+  },
+  "Frank": {
+    "by_map_type": {
+      "closed": { "gadget": "Irresistible" },
+      "open":   { "gadget": "Active Noise Canceling" }
+    }
+  }
+}
